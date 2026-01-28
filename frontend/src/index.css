@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+@config "../tailwind.config.js";
+
+@layer base {
+  :root {
+    /* --- Main Background: #0f172a (Slate-900) --- */
+    --background: 222 47% 11%;
+    /* Main Text: Slate-50 */
+    --foreground: 210 40% 98%;
+
+    /* --- Cards & Popovers --- */
+    /* Giữ màu nền card giống nền web hoặc sáng hơn 1 chút (Slate-900/800) */
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+    --card-shadow: 222 47% 5%; /* Shadow đậm hơn cho nền tối */
+
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+
+    /* --- Primary Color (Giữ tông tím của bạn nhưng chỉnh lại cho nổi trên nền tối) --- */
+    --primary: 258 89% 65%;
+    --primary-light: 258 89% 75%;
+    --primary-dark: 263 69% 50%;
+    --primary-foreground: 210 40% 98%;
+
+    /* --- Secondary --- */
+    --secondary: 217 33% 17%; /* Slate-800 */
+    --secondary-foreground: 210 40% 98%;
+
+    /* --- Muted --- */
+    --muted: 217 33% 17%; /* Slate-800 */
+    --muted-foreground: 215 20% 65%; /* Slate-400 (Màu chữ phụ quan trọng) */
+
+    /* --- Accent (Hover effects) --- */
+    --accent: 217 33% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    /* --- Functional Colors --- */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 70% 45%; /* Sáng hơn một chút để nổi trên nền tối */
+    --success-foreground: 0 0% 100%;
+
+    --info: 226 100% 63%;
+    --info-foreground: 0 0% 100%;
+
+    /* --- Borders & Inputs --- */
+    --border: 217 33% 17%; /* Slate-800 - Viền nhẹ nhàng */
+    --input: 217 33% 17%;
+    --ring: 258 89% 65%; /* Màu focus */
+
+    /* --- Gradients (Đã chỉnh sang tông tối) --- */
+    --gradient-primary: linear-gradient(
+      135deg,
+      hsl(258 89% 65%) 0%,
+      hsl(263 69% 50%) 100%
+    );
+    /* Gradient nền tối nhẹ để tạo chiều sâu nếu cần dùng */
+    --gradient-background: linear-gradient(
+      135deg,
+      hsl(222 47% 11%) 0%,
+      hsl(215 28% 17%) 100%
+    );
+    --gradient-card: linear-gradient(
+      135deg,
+      hsl(217 33% 17%) 0%,
+      hsl(222 47% 11%) 100%
+    );
+
+    /* --- Shadows --- */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.3);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.3),
+      0 2px 4px -2px hsl(0 0% 0% / 0.3);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.3),
+      0 4px 6px -4px hsl(0 0% 0% / 0.3);
+    --shadow-glow: 0 0 20px hsl(258 89% 65% / 0.2);
+
+    /* --- Radius & Transitions --- */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    --radius: 0.5rem;
+
+    /* --- Sidebar (Dark style) --- */
+    --sidebar-background: 222 47% 11%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 258 89% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217 33% 17%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 217 33% 17%;
+    --sidebar-ring: 258 89% 65%;
+  }
+
+  /* Vì :root đã là Dark Mode, class .dark có thể dùng cho theme tương phản cao hơn hoặc giữ nguyên */
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+    /* ... các giá trị dark khác giống như trên ... */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
