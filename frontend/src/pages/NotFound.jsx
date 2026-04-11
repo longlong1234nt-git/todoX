@@ -17,12 +17,3 @@ const NotFound = () => {
 }
 
 export default NotFound
-//flex flex-col sắp xếp phần tử con theo cột
-//items-center justify-center căn giữa cả ngang lẫn dọc
-//min-h-screen chiều của khối này bằng tối thiểu height of screen 
-//max-w-full ảnh k vược quá khung mb= margin botton , 
-//text-xl chữ to hơn, font-semibold chữ đậm
-
-//inline-block : show as a block 
-//transition hiệu ứng khi hover 
-// 

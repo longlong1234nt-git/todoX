@@ -1,5 +1,3 @@
-// phần này để khi code thì chỉ cần ghi filtertype + value => dễ nhớ dễ dùng
-
 export const FilterType = {
     all: "All",
     active: "Active",

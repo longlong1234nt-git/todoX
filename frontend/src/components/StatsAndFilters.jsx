@@ -12,7 +12,6 @@ const StatsAndFilters = ({completedTasksCount = 0, activeTasksCount = 0, filter 
         variant = "secondary"
         className = "bg-white/50 text-accent-foreground border-info/20"
         >
-          {/* {activeTasksCount} {FilterType.active} */}
           <span>{activeTasksCount}</span>
           <span>{FilterType.active}</span>
         </Badge>

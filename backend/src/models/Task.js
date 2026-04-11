@@ -21,11 +21,8 @@ const taskSchema = new mongoose.Schema(
     },
     {
         timestamps: true,
-        //created at and updated at tự động thêm vào
     }
 );
 
-//tạo model dựa trên schema
-//tự schema vừa đĩnh nghĩa, sinh ra một model task
 const Task = mongoose.model("Task", taskSchema);
 export default Task;

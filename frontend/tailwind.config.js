@@ -22,10 +22,10 @@ module.exports = {
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
         background: {
-          DEFAULT: "hsl(var(--background))", // Sẽ nhận màu #0f172a
+          DEFAULT: "hsl(var(--background))",
           secondary: "hsl(var(--background-secondary))",
         },
-        foreground: "hsl(var(--foreground))", // Sẽ nhận màu trắng/xám sáng
+        foreground: "hsl(var(--foreground))",
         primary: {
           DEFAULT: "hsl(var(--primary))",
           light: "hsl(var(--primary-light))",

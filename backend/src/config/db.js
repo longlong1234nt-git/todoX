@@ -10,8 +10,6 @@ export const connectDB = async () => {
     }catch (error) {
         console.error("Error when connect database", error);
         process.exit(1);
-        // số 1 exit with error
-        //số 0 exit with success
 
     }
 };
